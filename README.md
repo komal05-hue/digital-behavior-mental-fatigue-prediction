@@ -75,7 +75,7 @@ The ROC curve visualization helps understand how well the model distinguishes be
 
 ## ROC Curve Visualization
 
-![ROC Curve](images/roc_multiclass.png)
+![ROC Curve](roc_multiclass.png)
 
 ---
 
